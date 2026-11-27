@@ -1,0 +1,1 @@
+Place the supplied `bangalore_crime_dataset.csv` file in this folder before running the script. The dataset has not been committed to this public repository.

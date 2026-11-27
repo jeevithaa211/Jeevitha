@@ -1,0 +1,1 @@
+Generated monthly count tables, test predictions, forecast CSV, and plots are written here when `src/crime_forecasting.py` runs.

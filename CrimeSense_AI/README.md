@@ -7,10 +7,10 @@ This project analyzes monthly recorded crime incidents in Bengaluru and demonstr
 - `requirements.txt` — Python dependencies.
 - `data/` — place `bangalore_crime_dataset.csv` here before running.
 
-The dataset and ready-to-upload package are available in the ChatGPT conversation's ZIP attachment. The dataset is not committed in this repository folder yet.
+**Dataset note:** The CSV is not included in this public repository. Add the dataset to `data/bangalore_crime_dataset.csv` before running the script.
 
 ## Dataset expectations
-The CSV should include a `date` column. The supplied dataset has incident-level rows; the script aggregates them into monthly counts.
+The CSV should include a `date` column. The script aggregates incident-level rows into monthly counts.
 
 ## Setup and run
 Use Python 3.10 or newer.
@@ -30,4 +30,4 @@ The script expects `data/bangalore_crime_dataset.csv` and writes results to `out
 - Monthly forecast for 2027
 
 ## Important limitations
-There are only 24 monthly observations (January 2023–December 2024) in the supplied data. A short holdout and long-range forecast are uncertain. Results describe recorded dataset entries, not verified future crime, and should not be used for operational policing or decisions about individuals or neighborhoods.
+The supplied dataset has 24 monthly observations (January 2023–December 2024). A short holdout and long-range forecast are uncertain. Results describe recorded dataset entries, not verified future crime, and should not be used for operational policing or decisions about individuals or neighborhoods.
